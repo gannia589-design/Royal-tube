@@ -1,0 +1,212 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Private authenticated user record storing PII, preferences, and role",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Firebase Auth UID matching document ID" },
+        "email": { "type": "string", "description": "User email address (PII)" },
+        "displayName": { "type": "string", "description": "Display name" },
+        "photoUrl": { "type": "string", "description": "Optional avatar URL" },
+        "language": { "type": "string", "enum": ["en", "hi"], "description": "Preferred UI language" },
+        "role": { "type": "string", "enum": ["user", "admin"], "description": "Account role" },
+        "suspended": { "type": "boolean", "description": "Admin moderation flag" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server timestamp on create" },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server timestamp on update" }
+      },
+      "required": ["userId", "email", "displayName", "language", "role", "suspended", "createdAt", "updatedAt"]
+    },
+    "AdminMarker": {
+      "title": "AdminMarker",
+      "description": "Trusted lookup document granting administrator privileges",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "createdAt"]
+    },
+    "Channel": {
+      "title": "Channel",
+      "description": "Public creator channel profile with aggregate metrics (no PII)",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string" },
+        "name": { "type": "string" },
+        "handle": { "type": "string" },
+        "description": { "type": "string" },
+        "category": { "type": "string", "enum": ["Entertainment", "Music", "Gaming", "Education", "Tech", "Vlogs", "Sports", "News", "Comedy", "Cinema"] },
+        "avatarUrl": { "type": "string" },
+        "bannerUrl": { "type": "string" },
+        "verified": { "type": "boolean" },
+        "suspended": { "type": "boolean" },
+        "subscribersCount": { "type": "integer" },
+        "videosCount": { "type": "integer" },
+        "totalViews": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "name", "handle", "description", "category", "verified", "suspended", "subscribersCount", "videosCount", "totalViews", "createdAt", "updatedAt"]
+    },
+    "Video": {
+      "title": "Video",
+      "description": "Uploaded video or vertical Short metadata and streaming reference",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string" },
+        "channelId": { "type": "string" },
+        "channelName": { "type": "string" },
+        "channelAvatarUrl": { "type": "string" },
+        "title": { "type": "string" },
+        "description": { "type": "string" },
+        "videoUrl": { "type": "string" },
+        "thumbnailUrl": { "type": "string" },
+        "category": { "type": "string", "enum": ["Entertainment", "Music", "Gaming", "Education", "Tech", "Vlogs", "Sports", "News", "Comedy", "Cinema"] },
+        "language": { "type": "string", "enum": ["en", "hi", "both"] },
+        "kind": { "type": "string", "enum": ["video", "short"] },
+        "durationSec": { "type": "integer" },
+        "status": { "type": "string", "enum": ["published", "pending", "rejected", "removed"] },
+        "tags": { "type": "array" },
+        "viewsCount": { "type": "integer" },
+        "likesCount": { "type": "integer" },
+        "commentsCount": { "type": "integer" },
+        "reportsCount": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "channelId", "channelName", "title", "description", "videoUrl", "category", "language", "kind", "durationSec", "status", "tags", "viewsCount", "likesCount", "commentsCount", "reportsCount", "createdAt", "updatedAt"]
+    },
+    "VideoLike": {
+      "title": "VideoLike",
+      "description": "Marker document tracking a user's like on a video",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "videoId": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "videoId", "createdAt"]
+    },
+    "Comment": {
+      "title": "Comment",
+      "description": "Viewer comment on a video or Short",
+      "type": "object",
+      "properties": {
+        "videoId": { "type": "string" },
+        "authorId": { "type": "string" },
+        "authorName": { "type": "string" },
+        "authorPhotoUrl": { "type": "string" },
+        "text": { "type": "string" },
+        "likesCount": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["videoId", "authorId", "authorName", "text", "likesCount", "createdAt", "updatedAt"]
+    },
+    "Subscription": {
+      "title": "Subscription",
+      "description": "User's subscription entry for a creator channel",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "channelId": { "type": "string" },
+        "channelName": { "type": "string" },
+        "channelAvatarUrl": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "channelId", "channelName", "createdAt"]
+    },
+    "LibraryVideoEntry": {
+      "title": "LibraryVideoEntry",
+      "description": "Saved reference in user's liked videos or watch history",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "videoId": { "type": "string" },
+        "videoTitle": { "type": "string" },
+        "thumbnailUrl": { "type": "string" },
+        "channelName": { "type": "string" },
+        "kind": { "type": "string", "enum": ["video", "short"] },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "videoId", "videoTitle", "channelName", "kind", "createdAt"]
+    },
+    "Report": {
+      "title": "Report",
+      "description": "Content moderation report submitted by viewers",
+      "type": "object",
+      "properties": {
+        "reporterId": { "type": "string" },
+        "targetType": { "type": "string", "enum": ["video", "comment", "channel"] },
+        "targetId": { "type": "string" },
+        "targetTitle": { "type": "string" },
+        "reason": { "type": "string" },
+        "details": { "type": "string" },
+        "status": { "type": "string", "enum": ["open", "resolved", "dismissed"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["reporterId", "targetType", "targetId", "targetTitle", "reason", "details", "status", "createdAt", "updatedAt"]
+    },
+    "PlatformSettings": {
+      "title": "PlatformSettings",
+      "description": "Global platform configuration controlled by admins",
+      "type": "object",
+      "properties": {
+        "announcementEn": { "type": "string" },
+        "announcementHi": { "type": "string" },
+        "uploadsEnabled": { "type": "boolean" },
+        "autoApproveVideos": { "type": "boolean" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["announcementEn", "announcementHi", "uploadsEnabled", "autoApproveVideos", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Private user account profiles"
+    },
+    "/admins/{userId}": {
+      "schema": { "$ref": "#/entities/AdminMarker" },
+      "description": "Admin role assignment lookup"
+    },
+    "/channels/{channelId}": {
+      "schema": { "$ref": "#/entities/Channel" },
+      "description": "Public creator channels"
+    },
+    "/videos/{videoId}": {
+      "schema": { "$ref": "#/entities/Video" },
+      "description": "Public videos and vertical Shorts"
+    },
+    "/videos/{videoId}/likes/{userId}": {
+      "schema": { "$ref": "#/entities/VideoLike" },
+      "description": "Per-user like marker documents"
+    },
+    "/videos/{videoId}/comments/{commentId}": {
+      "schema": { "$ref": "#/entities/Comment" },
+      "description": "Comments nested under each video"
+    },
+    "/users/{userId}/subscriptions/{channelId}": {
+      "schema": { "$ref": "#/entities/Subscription" },
+      "description": "User channel subscriptions"
+    },
+    "/users/{userId}/likedVideos/{videoId}": {
+      "schema": { "$ref": "#/entities/LibraryVideoEntry" },
+      "description": "User liked videos list"
+    },
+    "/users/{userId}/watchHistory/{videoId}": {
+      "schema": { "$ref": "#/entities/LibraryVideoEntry" },
+      "description": "User watch history list"
+    },
+    "/reports/{reportId}": {
+      "schema": { "$ref": "#/entities/Report" },
+      "description": "User-submitted moderation reports"
+    },
+    "/adminSettings/{settingId}": {
+      "schema": { "$ref": "#/entities/PlatformSettings" },
+      "description": "Global platform configuration"
+    }
+  }
+}

@@ -1,0 +1,191 @@
+<resources>
+    <string name="app_name">Royal Tube</string>
+
+    <!-- Brand & Auth -->
+    <string name="brand_wordmark">ROYAL TUBE</string>
+    <string name="auth_tagline">Cinema, Shorts &amp; Creators — Unbound.</string>
+    <string name="auth_subtitle">Sign in with Google to stream videos, follow creators, publish your channel, and join the community.</string>
+    <string name="sign_in_google">Sign in with Google</string>
+    <string name="sign_in_cancelled">Sign-in was cancelled. Tap to try again.</string>
+    <string name="sign_out">Sign out</string>
+    <string name="language_label">Language</string>
+    <string name="language_english">English</string>
+    <string name="language_hindi">हिन्दी</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_shorts">Shorts</string>
+    <string name="nav_subscriptions">Subs</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Home & Search -->
+    <string name="search_hint">Search videos, channels, tags…</string>
+    <string name="cat_all">All</string>
+    <string name="cat_entertainment">Entertainment</string>
+    <string name="cat_music">Music</string>
+    <string name="cat_gaming">Gaming</string>
+    <string name="cat_education">Education</string>
+    <string name="cat_tech">Tech</string>
+    <string name="cat_vlogs">Vlogs</string>
+    <string name="cat_sports">Sports</string>
+    <string name="cat_news">News</string>
+    <string name="cat_comedy">Comedy</string>
+    <string name="cat_cinema">Cinema</string>
+    <string name="empty_videos_title">No videos yet</string>
+    <string name="empty_videos_subtitle">Be the first creator to publish a video on Royal Tube.</string>
+    <string name="empty_search_subtitle">No videos match your filter. Try another category or search term.</string>
+    <string name="upload_now">Upload Video</string>
+    <string name="views_suffix">views</string>
+    <string name="retry">Retry</string>
+    <string name="loading">Loading…</string>
+    <string name="platform_announcement">Announcement</string>
+    <string name="shorts_shelf_title">Royal Shorts</string>
+    <string name="see_all">See all</string>
+
+    <!-- Shorts -->
+    <string name="empty_shorts_title">No Shorts yet</string>
+    <string name="empty_shorts_subtitle">Create a vertical Short in Creator Studio to light up this feed.</string>
+    <string name="create_short">Create Short</string>
+    <string name="swipe_hint">Swipe up for next</string>
+
+    <!-- Video Player & Comments -->
+    <string name="like">Like</string>
+    <string name="liked">Liked</string>
+    <string name="comments">Comments</string>
+    <string name="share">Share</string>
+    <string name="report">Report</string>
+    <string name="subscribe">Subscribe</string>
+    <string name="subscribed">Subscribed</string>
+    <string name="subscribers_suffix">subscribers</string>
+    <string name="add_comment_hint">Write a comment…</string>
+    <string name="post">Post</string>
+    <string name="no_comments">No comments yet. Start the conversation!</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="video_playback_error">Could not play this video stream. Verify the URL is a valid direct MP4/HLS link or local device video.</string>
+    <string name="local_video_note">Local device video URI</string>
+    <string name="more_videos">Up Next</string>
+    <string name="description">Description</string>
+    <string name="back">Back</string>
+    <string name="share_video_subject">Watch on Royal Tube</string>
+    <string name="report_submitted">Report submitted for Admin review.</string>
+    <string name="report_reason_label">Reason</string>
+    <string name="report_details_label">Details (optional)</string>
+    <string name="submit_report">Submit Report</string>
+    <string name="reason_spam">Spam or misleading</string>
+    <string name="reason_abuse">Harassment or abuse</string>
+    <string name="reason_copyright">Copyright concern</string>
+    <string name="reason_inappropriate">Inappropriate content</string>
+    <string name="deleted_successfully">Deleted successfully.</string>
+
+    <!-- Subscriptions -->
+    <string name="subs_title">Subscriptions</string>
+    <string name="subs_empty_title">No subscriptions yet</string>
+    <string name="subs_empty_subtitle">Follow creators to see their latest videos and channels here.</string>
+    <string name="discover_channels">Discover Channels</string>
+    <string name="videos_from_subs">Latest from your channels</string>
+    <string name="unsubscribe">Unsubscribe</string>
+
+    <!-- Channel -->
+    <string name="channel_videos">Videos</string>
+    <string name="channel_shorts">Shorts</string>
+    <string name="channel_about">About</string>
+    <string name="verified_creator">Verified Creator</string>
+    <string name="channel_suspended_badge">Suspended</string>
+    <string name="create_channel_title">Create Your Channel</string>
+    <string name="edit_channel_title">Edit Channel</string>
+    <string name="channel_name_label">Channel Name</string>
+    <string name="channel_handle_label">Handle (e.g. @royalcinema)</string>
+    <string name="channel_desc_label">Description</string>
+    <string name="channel_avatar_label">Avatar Image URL (https://, optional)</string>
+    <string name="channel_banner_label">Banner Image URL (https://, optional)</string>
+    <string name="channel_saved">Channel saved.</string>
+    <string name="videos_label">Videos</string>
+    <string name="views_label">Views</string>
+    <string name="likes_label">Likes</string>
+    <string name="subs_label">Subscribers</string>
+
+    <!-- Creator Studio & Upload -->
+    <string name="studio_title">Creator Studio</string>
+    <string name="studio_no_channel_title">Launch your Royal Tube channel</string>
+    <string name="studio_no_channel_subtitle">Set up your creator identity to upload videos, publish Shorts, and track real-time analytics.</string>
+    <string name="studio_create_channel">Create Channel</string>
+    <string name="studio_my_content">Your Content</string>
+    <string name="studio_no_content">You have not published any videos yet.</string>
+    <string name="studio_upload_video">Upload Video / Short</string>
+    <string name="uploads_disabled_notice">Uploads are currently paused by the administrator.</string>
+    <string name="upload_title">Publish to Royal Tube</string>
+    <string name="edit_video_title">Edit Video</string>
+    <string name="video_title_label">Title</string>
+    <string name="video_desc_label">Description</string>
+    <string name="video_url_label">Stream URL (https:// MP4 or HLS)</string>
+    <string name="thumb_url_label">Thumbnail URL (https://, optional)</string>
+    <string name="tags_label">Tags (comma separated, max 10)</string>
+    <string name="pick_device_video">Pick Video from Device</string>
+    <string name="device_video_selected">Device video selected</string>
+    <string name="storage_cloud_note">Device videos play locally via Photo Picker. For cross-device streaming, paste a direct HTTPS MP4/HLS link. Full binary cloud uploads require enabling Firebase Storage in the Firebase console.</string>
+    <string name="format_label">Format</string>
+    <string name="format_video">Video (16:9)</string>
+    <string name="format_short">Short (9:16)</string>
+    <string name="duration_label">Duration (seconds)</string>
+    <string name="category_label">Category</string>
+    <string name="publish">Publish</string>
+    <string name="submit_for_review">Submit for Review</string>
+    <string name="status_published">Published</string>
+    <string name="status_pending">Pending</string>
+    <string name="status_rejected">Rejected</string>
+    <string name="status_removed">Removed</string>
+    <string name="video_published">Published to Royal Tube!</string>
+    <string name="video_updated">Video updated.</string>
+    <string name="error_url_invalid">Enter a valid https:// URL or pick a device video.</string>
+    <string name="error_title_short">Title must be at least 2 characters.</string>
+
+    <!-- Profile & Settings -->
+    <string name="profile_title">Account &amp; Library</string>
+    <string name="liked_videos">Liked Videos</string>
+    <string name="watch_history">Watch History</string>
+    <string name="no_liked_videos">No liked videos yet.</string>
+    <string name="no_watch_history">Your watch history is empty.</string>
+    <string name="settings_title">Settings</string>
+    <string name="dark_theme_label">Obsidian Dark Theme</string>
+    <string name="admin_panel">Admin Panel</string>
+    <string name="admin_badge">Administrator</string>
+    <string name="my_channel">My Channel</string>
+
+    <!-- Admin Panel -->
+    <string name="admin_title">Admin Control Center</string>
+    <string name="admin_tab_overview">Overview</string>
+    <string name="admin_tab_videos">Videos</string>
+    <string name="admin_tab_channels">Channels</string>
+    <string name="admin_tab_reports">Reports</string>
+    <string name="admin_tab_settings">Settings</string>
+    <string name="admin_approve">Approve</string>
+    <string name="admin_reject">Reject</string>
+    <string name="admin_remove">Remove</string>
+    <string name="admin_restore">Restore</string>
+    <string name="admin_verify">Verify</string>
+    <string name="admin_unverify">Unverify</string>
+    <string name="admin_suspend">Suspend</string>
+    <string name="admin_unsuspend">Restore</string>
+    <string name="admin_resolve">Resolve</string>
+    <string name="admin_dismiss">Dismiss</string>
+    <string name="admin_open_reports">Open Reports</string>
+    <string name="admin_pending_videos">Pending</string>
+    <string name="admin_total_channels">Channels</string>
+    <string name="admin_published_videos">Published</string>
+    <string name="admin_announcement_en">Announcement (English)</string>
+    <string name="admin_announcement_hi">Announcement (Hindi)</string>
+    <string name="admin_uploads_enabled">Allow New Uploads</string>
+    <string name="admin_auto_approve">Auto-Approve Uploads</string>
+    <string name="admin_settings_saved">Platform settings updated.</string>
+    <string name="admin_no_reports">No reports in queue.</string>
+    <string name="admin_no_channels">No channels found.</string>
+    <string name="admin_no_videos">No videos found.</string>
+    <string name="admin_access_denied">Administrator access required.</string>
+    <string name="status_open">Open</string>
+    <string name="status_resolved">Resolved</string>
+    <string name="status_dismissed">Dismissed</string>
+</resources>

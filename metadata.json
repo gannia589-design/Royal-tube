@@ -1,0 +1,6 @@
+{
+  "name": "Royal Tube",
+  "description": "A professional video sharing app featuring channels, Shorts, uploads, comments, likes, subscriptions, Creator Studio, and Admin Panel in English and Hindi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

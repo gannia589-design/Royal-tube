@@ -1,0 +1,191 @@
+<resources>
+    <string name="app_name">रॉयल ट्यूब</string>
+
+    <!-- Brand & Auth -->
+    <string name="brand_wordmark">ROYAL TUBE</string>
+    <string name="auth_tagline">सिनेमा, शॉर्ट्स और क्रिएटर्स — बिना सीमाओं के।</string>
+    <string name="auth_subtitle">वीडियो देखने, क्रिएटर्स को फ़ॉलो करने, अपना चैनल बनाने और समुदाय से जुड़ने के लिए Google से साइन इन करें।</string>
+    <string name="sign_in_google">Google से साइन इन करें</string>
+    <string name="sign_in_cancelled">साइन-इन रद्द कर दिया गया। पुनः प्रयास करें।</string>
+    <string name="sign_out">साइन आउट</string>
+    <string name="language_label">भाषा</string>
+    <string name="language_english">English</string>
+    <string name="language_hindi">हिन्दी</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">होम</string>
+    <string name="nav_shorts">शॉर्ट्स</string>
+    <string name="nav_subscriptions">सदस्यता</string>
+    <string name="nav_studio">स्टूडियो</string>
+    <string name="nav_profile">प्रोफ़ाइल</string>
+
+    <!-- Home & Search -->
+    <string name="search_hint">वीडियो, चैनल या टैग खोजें…</string>
+    <string name="cat_all">सभी</string>
+    <string name="cat_entertainment">मनोरंजन</string>
+    <string name="cat_music">संगीत</string>
+    <string name="cat_gaming">गेमिंग</string>
+    <string name="cat_education">शिक्षा</string>
+    <string name="cat_tech">टेक</string>
+    <string name="cat_vlogs">व्लॉग्स</string>
+    <string name="cat_sports">खेल</string>
+    <string name="cat_news">समाचार</string>
+    <string name="cat_comedy">कॉमेडी</string>
+    <string name="cat_cinema">सिनेमा</string>
+    <string name="empty_videos_title">अभी कोई वीडियो नहीं है</string>
+    <string name="empty_videos_subtitle">रॉयल ट्यूब पर पहला वीडियो प्रकाशित करने वाले क्रिएटर बनें।</string>
+    <string name="empty_search_subtitle">आपकी खोज से कोई वीडियो मेल नहीं खाया। दूसरी श्रेणी या शब्द आज़माएं।</string>
+    <string name="upload_now">वीडियो अपलोड करें</string>
+    <string name="views_suffix">व्यूज़</string>
+    <string name="retry">पुनः प्रयास</string>
+    <string name="loading">लोड हो रहा है…</string>
+    <string name="platform_announcement">घोषणा</string>
+    <string name="shorts_shelf_title">रॉयल शॉर्ट्स</string>
+    <string name="see_all">सभी देखें</string>
+
+    <!-- Shorts -->
+    <string name="empty_shorts_title">अभी कोई शॉर्ट्स नहीं है</string>
+    <string name="empty_shorts_subtitle">क्रिएटर स्टूडियो में वर्टिकल शॉर्ट बनाएं और इस फ़ीड को रोशन करें।</string>
+    <string name="create_short">शॉर्ट बनाएं</string>
+    <string name="swipe_hint">अगले के लिए ऊपर स्वाइप करें</string>
+
+    <!-- Video Player & Comments -->
+    <string name="like">पसंद</string>
+    <string name="liked">पसंद किया</string>
+    <string name="comments">टिप्पणियाँ</string>
+    <string name="share">शेयर</string>
+    <string name="report">रिपोर्ट</string>
+    <string name="subscribe">सब्सक्राइब</string>
+    <string name="subscribed">सब्सक्राइब्ड</string>
+    <string name="subscribers_suffix">सब्सक्राइबर्स</string>
+    <string name="add_comment_hint">टिप्पणी लिखें…</string>
+    <string name="post">पोस्ट</string>
+    <string name="no_comments">अभी कोई टिप्पणी नहीं है। चर्चा शुरू करें!</string>
+    <string name="delete">हटाएं</string>
+    <string name="edit">संपादित करें</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="save">सहेजें</string>
+    <string name="video_playback_error">यह वीडियो स्ट्रीम नहीं चल सकी। सुनिश्चित करें कि लिंक एक मान्य MP4/HLS या लोकल वीडियो है।</string>
+    <string name="local_video_note">डिवाइस लोकल वीडियो</string>
+    <string name="more_videos">अगले वीडियो</string>
+    <string name="description">विवरण</string>
+    <string name="back">वापस</string>
+    <string name="share_video_subject">रॉयल ट्यूब पर देखें</string>
+    <string name="report_submitted">एडमिन समीक्षा के लिए रिपोर्ट भेज दी गई।</string>
+    <string name="report_reason_label">कारण</string>
+    <string name="report_details_label">विवरण (वैकल्पिक)</string>
+    <string name="submit_report">रिपोर्ट भेजें</string>
+    <string name="reason_spam">स्पैम या भ्रामक</string>
+    <string name="reason_abuse">उत्पीड़न या दुर्व्यवहार</string>
+    <string name="reason_copyright">कॉपीराइट समस्या</string>
+    <string name="reason_inappropriate">अनुचित सामग्री</string>
+    <string name="deleted_successfully">सफलतापूर्वक हटाया गया।</string>
+
+    <!-- Subscriptions -->
+    <string name="subs_title">सदस्यता</string>
+    <string name="subs_empty_title">अभी कोई सदस्यता नहीं</string>
+    <string name="subs_empty_subtitle">उनके नवीनतम वीडियो और चैनल देखने के लिए क्रिएटर्स को सब्सक्राइब करें।</string>
+    <string name="discover_channels">चैनल खोजें</string>
+    <string name="videos_from_subs">आपके चैनलों के नवीनतम वीडियो</string>
+    <string name="unsubscribe">सदस्यता हटाएं</string>
+
+    <!-- Channel -->
+    <string name="channel_videos">वीडियो</string>
+    <string name="channel_shorts">शॉर्ट्स</string>
+    <string name="channel_about">परिचय</string>
+    <string name="verified_creator">सत्यापित क्रिएटर</string>
+    <string name="channel_suspended_badge">निलंबित</string>
+    <string name="create_channel_title">अपना चैनल बनाएं</string>
+    <string name="edit_channel_title">चैनल संपादित करें</string>
+    <string name="channel_name_label">चैनल का नाम</string>
+    <string name="channel_handle_label">हैंडल (उदा. @royalcinema)</string>
+    <string name="channel_desc_label">विवरण</string>
+    <string name="channel_avatar_label">अवतार इमेज URL (https://, वैकल्पिक)</string>
+    <string name="channel_banner_label">बैनर इमेज URL (https://, वैकल्पिक)</string>
+    <string name="channel_saved">चैनल सहेजा गया।</string>
+    <string name="videos_label">वीडियो</string>
+    <string name="views_label">व्यूज़</string>
+    <string name="likes_label">लाइक्स</string>
+    <string name="subs_label">सब्सक्राइबर्स</string>
+
+    <!-- Creator Studio & Upload -->
+    <string name="studio_title">क्रिएटर स्टूडियो</string>
+    <string name="studio_no_channel_title">अपना रॉयल ट्यूब चैनल शुरू करें</string>
+    <string name="studio_no_channel_subtitle">वीडियो अपलोड करने, शॉर्ट्स प्रकाशित करने और रियल-टाइम आंकड़े देखने के लिए अपना चैनल बनाएं।</string>
+    <string name="studio_create_channel">चैनल बनाएं</string>
+    <string name="studio_my_content">आपकी सामग्री</string>
+    <string name="studio_no_content">आपने अभी तक कोई वीडियो प्रकाशित नहीं किया है।</string>
+    <string name="studio_upload_video">वीडियो / शॉर्ट अपलोड करें</string>
+    <string name="uploads_disabled_notice">एडमिन द्वारा अभी अपलोड अस्थायी रूप से बंद हैं।</string>
+    <string name="upload_title">रॉयल ट्यूब पर प्रकाशित करें</string>
+    <string name="edit_video_title">वीडियो संपादित करें</string>
+    <string name="video_title_label">शीर्षक</string>
+    <string name="video_desc_label">विवरण</string>
+    <string name="video_url_label">स्ट्रीम URL (https:// MP4 या HLS)</string>
+    <string name="thumb_url_label">थंबनेल URL (https://, वैकल्पिक)</string>
+    <string name="tags_label">टैग्स (कॉमा से अलग, अधिकतम 10)</string>
+    <string name="pick_device_video">डिवाइस से वीडियो चुनें</string>
+    <string name="device_video_selected">डिवाइस वीडियो चुना गया</string>
+    <string name="storage_cloud_note">डिवाइस वीडियो लोकल रूप से Photo Picker से चलते हैं। सभी डिवाइस पर स्ट्रीम करने के लिए सीधा HTTPS MP4/HLS लिंक दें। पूर्ण क्लाउड वीडियो अपलोड के लिए Firebase कंसोल में Firebase Storage सक्षम करें।</string>
+    <string name="format_label">फ़ॉर्मेट</string>
+    <string name="format_video">वीडियो (16:9)</string>
+    <string name="format_short">शॉर्ट (9:16)</string>
+    <string name="duration_label">अवधि (सेकंड में)</string>
+    <string name="category_label">श्रेणी</string>
+    <string name="publish">प्रकाशित करें</string>
+    <string name="submit_for_review">समीक्षा हेतु भेजें</string>
+    <string name="status_published">प्रकाशित</string>
+    <string name="status_pending">समीक्षाधीन</string>
+    <string name="status_rejected">अस्वीकृत</string>
+    <string name="status_removed">हटाया गया</string>
+    <string name="video_published">रॉयल ट्यूब पर प्रकाशित हो गया!</string>
+    <string name="video_updated">वीडियो अपडेट हो गया।</string>
+    <string name="error_url_invalid">एक मान्य https:// URL दर्ज करें या डिवाइस से वीडियो चुनें।</string>
+    <string name="error_title_short">शीर्षक कम से कम 2 अक्षरों का होना चाहिए।</string>
+
+    <!-- Profile & Settings -->
+    <string name="profile_title">खाता और लाइब्रेरी</string>
+    <string name="liked_videos">पसंद किए गए वीडियो</string>
+    <string name="watch_history">देखने का इतिहास</string>
+    <string name="no_liked_videos">अभी कोई पसंद किया गया वीडियो नहीं।</string>
+    <string name="no_watch_history">आपका देखने का इतिहास खाली है।</string>
+    <string name="settings_title">सेटिंग्स</string>
+    <string name="dark_theme_label">ऑब्सिडियन डार्क थीम</string>
+    <string name="admin_panel">एडमिन पैनल</string>
+    <string name="admin_badge">प्रशासक</string>
+    <string name="my_channel">मेरा चैनल</string>
+
+    <!-- Admin Panel -->
+    <string name="admin_title">एडमिन नियंत्रण केंद्र</string>
+    <string name="admin_tab_overview">अवलोकन</string>
+    <string name="admin_tab_videos">वीडियो</string>
+    <string name="admin_tab_channels">चैनल</string>
+    <string name="admin_tab_reports">रिपोर्ट्स</string>
+    <string name="admin_tab_settings">सेटिंग्स</string>
+    <string name="admin_approve">स्वीकार करें</string>
+    <string name="admin_reject">अस्वीकार करें</string>
+    <string name="admin_remove">हटाएं</string>
+    <string name="admin_restore">बहाल करें</string>
+    <string name="admin_verify">सत्यापित करें</string>
+    <string name="admin_unverify">सत्यापन हटाएं</string>
+    <string name="admin_suspend">निलंबित करें</string>
+    <string name="admin_unsuspend">बहाल करें</string>
+    <string name="admin_resolve">हल करें</string>
+    <string name="admin_dismiss">खारिज करें</string>
+    <string name="admin_open_reports">खुली रिपोर्ट्स</string>
+    <string name="admin_pending_videos">समीक्षाधीन</string>
+    <string name="admin_total_channels">कुल चैनल</string>
+    <string name="admin_published_videos">प्रकाशित</string>
+    <string name="admin_announcement_en">घोषणा (अंग्रेज़ी)</string>
+    <string name="admin_announcement_hi">घोषणा (हिन्दी)</string>
+    <string name="admin_uploads_enabled">नए अपलोड की अनुमति दें</string>
+    <string name="admin_auto_approve">अपलोड स्वतः स्वीकार करें</string>
+    <string name="admin_settings_saved">प्लेटफ़ॉर्म सेटिंग्स अपडेट हो गईं।</string>
+    <string name="admin_no_reports">कतार में कोई रिपोर्ट नहीं है।</string>
+    <string name="admin_no_channels">कोई चैनल नहीं मिला।</string>
+    <string name="admin_no_videos">कोई वीडियो नहीं मिला।</string>
+    <string name="admin_access_denied">प्रशासक अनुमति आवश्यक है।</string>
+    <string name="status_open">खुली</string>
+    <string name="status_resolved">हल की गई</string>
+    <string name="status_dismissed">खारिज</string>
+</resources>
